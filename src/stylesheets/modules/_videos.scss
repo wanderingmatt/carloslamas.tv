@@ -1,3 +1,10 @@
+@use "sass:color";
+@use '../framework/breakpoints' as *;
+@use '../framework/colors' as *;
+@use '../framework/ellipsis' as *;
+@use '../framework/placeholder-selectors' as *;
+@use '../framework/z-indexes' as *;
+
 .videos {
   ul {
     list-style-type: none;
@@ -98,7 +105,7 @@
         top: 0;
         transition: opacity .125s;
         &::before {
-          background-image: linear-gradient(to bottom, fade_out($purple, .25), $dark-purple);
+          background-image: linear-gradient(to bottom, color.adjust($purple, $alpha: -.25), $dark-purple);
           border-radius: 6px;
           bottom: 0;
           content: '';

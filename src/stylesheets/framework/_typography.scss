@@ -9,6 +9,10 @@
 // 89px - 5.61rem  @ 6.8125rem
 // 120px - 7.478rem @ 9.0625rem
 
+@use 'breakpoints' as *;
+@use 'colors' as *;
+@use 'fonts' as *;
+
 html, body { font-size: 16px; }
 
 body {

@@ -1,5 +1,9 @@
+@use "sass:color";
+@use '../framework/breakpoints' as *;
+@use '../framework/colors' as *;
+
 footer {
-  background: fade_out(#000, .6);
+  background: color.adjust(#000, $alpha: -.6);
   display: flex;
   flex-direction: column;
   padding: 1rem;

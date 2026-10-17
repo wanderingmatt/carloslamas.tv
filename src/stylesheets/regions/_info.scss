@@ -1,3 +1,6 @@
+@use '../framework/breakpoints' as *;
+@use '../framework/colors' as *;
+
 #info {
   background: $purple;
   color: $light-purple;

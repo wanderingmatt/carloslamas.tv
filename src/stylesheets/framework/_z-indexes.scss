@@ -1,3 +1,5 @@
+@use "sass:map";
+
 // Map, function, and mixin for defining and retrieving z-index values via names.
 
 $z-index: (
@@ -10,11 +12,11 @@ $z-index: (
 );
 
 @function z-index($layer) {
-  @if not map-has-key($z-index, $layer) {
+  @if not map.has-key($z-index, $layer) {
     @warn "No stack level found for `#{$layer}` in $z-index map.";
   }
 
-  @return map-get($z-index, $layer);
+  @return map.get($z-index, $layer);
 }
 
 @mixin z-index($layer) {

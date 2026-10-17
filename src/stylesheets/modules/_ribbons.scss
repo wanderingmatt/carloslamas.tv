@@ -1,6 +1,11 @@
+@use "sass:color";
+@use '../framework/breakpoints' as *;
+@use '../framework/colors' as *;
+@use '../framework/z-indexes' as *;
+
 .ribbon {
   backdrop-filter: blur(16px);
-  background-color: fade_out($purple, .1);
+  background-color: color.adjust($purple, $alpha: -.1);
   padding: 1rem;
   position: sticky;
   top: 0;

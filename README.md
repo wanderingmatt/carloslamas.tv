@@ -47,6 +47,12 @@ $ ncu -u
 $ npm install
 ```
 
+##### Sharp Patch
+
+Parcel uses [sharp](https://sharp.pixelplumbing.com/) to generate the resized/WebP thumbnails, but Parcel 2.16 only accepts sharp `^0.33.5`. To stay on a patched sharp (`0.35.x`), `patches/@parcel+transformer-image+2.16.4.patch` widens that range and is re-applied by [patch-package](https://www.npmjs.com/package/patch-package) after every `npm install`.
+
+When bumping Parcel: if the new version of `@parcel/transformer-image` accepts sharp `0.35` on its own, delete the `patches/` folder, the `postinstall` script, and `patch-package`. Otherwise, re-apply the one-line change in `node_modules/@parcel/transformer-image/lib/loadSharp.js` and run `npx patch-package @parcel/transformer-image`.
+
 ## Deploying
 
 The `deploy` task will automatically rebuild your app, copy everything in the local `dist` folder to the `gh-pages` branch, and push it to GitHub.

@@ -1,5 +1,7 @@
 // Placeholder selectors used throughout the site. Extend these to combine display styles into a single location in the production stylesheet.
 
+@use 'breakpoints' as *;
+
 %hidden { display: none; }
 // %shown { display: inline; }
 // %inherited { display: inherit; }
